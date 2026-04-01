@@ -1,0 +1,3 @@
+src、src2为程序代码，src2有改动。
+
+CMakeLists.txt为cmake配置文件，用于产生makefile，进一步用于程序的编译。

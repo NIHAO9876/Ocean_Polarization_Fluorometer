@@ -1,0 +1,3 @@
+/home/ubuntu/文档/mydocuments/my_compile_files/arm_compile_c_p/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/文档/mydocuments/my_compile_files/arm_compile_c_p/build/CMakeFiles/rebuild_cache.dir
+/home/ubuntu/文档/mydocuments/my_compile_files/arm_compile_c_p/build/CMakeFiles/comp.dir
